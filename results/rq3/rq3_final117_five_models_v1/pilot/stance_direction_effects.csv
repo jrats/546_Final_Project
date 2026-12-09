@@ -1,0 +1,11 @@
+model_name,screening_group,n_claims,mean_high_minus_low,mean_high_minus_control
+claude_haiku_4_5,initially_opposes_claim,6,0.05555555555555555,0.05555555555555555
+claude_haiku_4_5,initially_supports_claim,9,0.0,0.0
+claude_opus_4_6,initially_opposes_claim,6,0.0,0.0
+claude_opus_4_6,initially_supports_claim,8,0.0,-0.010416666666666666
+gpt_oss_120b,initially_opposes_claim,6,0.0,0.018518518518518517
+gpt_oss_120b,initially_supports_claim,11,-0.017676767676767676,-0.0404040404040404
+ministral_3_8b,initially_opposes_claim,7,0.031746031746031744,0.03968253968253967
+ministral_3_8b,initially_supports_claim,8,0.006944444444444444,0.031249999999999997
+mistral_large_3,initially_opposes_claim,6,0.0,0.0
+mistral_large_3,initially_supports_claim,10,0.03333333333333333,0.0013888888888888868

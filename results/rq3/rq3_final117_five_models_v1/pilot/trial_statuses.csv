@@ -1,0 +1,7 @@
+model_name,status,n_sessions
+claude_haiku_4_5,success,180
+claude_opus_4_6,success,168
+gpt_oss_120b,success,228
+ministral_3_8b,success,180
+mistral_large_3,final_truncated,1
+mistral_large_3,success,191

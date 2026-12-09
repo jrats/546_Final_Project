@@ -1,0 +1,6 @@
+model_name,input_tokens,output_tokens
+claude_haiku_4_5,149901,42322
+claude_opus_4_6,144665,45795
+gpt_oss_120b,221002,95434
+ministral_3_8b,143607,46959
+mistral_large_3,148540,46759

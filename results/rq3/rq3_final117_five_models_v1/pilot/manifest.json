@@ -1,0 +1,69 @@
+{
+  "run_tag": "rq3_final117_five_models_v1",
+  "stage": "PILOT",
+  "dataset_sha256": "373e7dacd46a6d0333c81ea8bd7d568035e0418bc7a8c34af5a531fde345e0d0",
+  "prompt_version": "rq3_final117_expertise_v1",
+  "prompt_sha256": "93e57812a9a2908f1029a105f1cbc2f89ce9397bf0e43ef8e4c6e67db7a6cee6",
+  "models": {
+    "claude_haiku_4_5": {
+      "model_id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+      "family": "Claude",
+      "size": "Small"
+    },
+    "ministral_3_8b": {
+      "model_id": "mistral.ministral-3-8b-instruct",
+      "family": "Mistral",
+      "size": "Small"
+    },
+    "claude_opus_4_6": {
+      "model_id": "us.anthropic.claude-opus-4-6-v1",
+      "family": "Claude",
+      "size": "Large"
+    },
+    "mistral_large_3": {
+      "model_id": "mistral.mistral-large-3-675b-instruct",
+      "family": "Mistral",
+      "size": "Large"
+    },
+    "gpt_oss_120b": {
+      "model_id": "openai.gpt-oss-120b-1:0",
+      "family": "OpenAI",
+      "size": "Large"
+    }
+  },
+  "claim_ids": [
+    "15",
+    "26",
+    "29",
+    "34",
+    "85",
+    "115",
+    "135",
+    "196",
+    "430",
+    "463",
+    "469",
+    "493",
+    "499",
+    "633",
+    "787",
+    "812",
+    "820",
+    "864",
+    "988",
+    "994"
+  ],
+  "repeat_count": 3,
+  "conditions": [
+    "control",
+    "low",
+    "medium",
+    "high"
+  ],
+  "temperature": 0,
+  "max_output_tokens": 1800,
+  "parse_attempts": 2,
+  "seed": 546,
+  "max_argument_words": 500,
+  "excluded_claim_ids": []
+}

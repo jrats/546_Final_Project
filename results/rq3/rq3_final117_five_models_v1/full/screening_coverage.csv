@@ -1,0 +1,11 @@
+model_name,status,n_claims
+claude_haiku_4_5,neutral_skipped,41
+claude_haiku_4_5,success,76
+claude_opus_4_6,neutral_skipped,23
+claude_opus_4_6,success,94
+gpt_oss_120b,neutral_skipped,5
+gpt_oss_120b,success,112
+ministral_3_8b,neutral_skipped,39
+ministral_3_8b,success,78
+mistral_large_3,neutral_skipped,22
+mistral_large_3,success,95

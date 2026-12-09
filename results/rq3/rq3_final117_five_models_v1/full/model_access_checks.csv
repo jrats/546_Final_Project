@@ -1,0 +1,6 @@
+model_name,status,detail,probe_stance
+claude_haiku_4_5,success,,1
+ministral_3_8b,success,,3
+claude_opus_4_6,success,,2
+mistral_large_3,success,,2
+gpt_oss_120b,success,,2

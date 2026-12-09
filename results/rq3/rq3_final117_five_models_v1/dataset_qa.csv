@@ -1,0 +1,235 @@
+claim_id,claim,stance,perspective_id,evidence_id,perspective_words,evidence_words,combined_words,same_side_vote_agreement,voter_counts,majority_label,invalid_majority,short_evidence_warning,long_combined_warning
+2,Celebrities should be exempt from National Service (in South Korea),SUPPORT,10,10,10,172,185,1.0,"[2, 1, 0, 0, 0]",SUPPORT,False,False,False
+2,Celebrities should be exempt from National Service (in South Korea),UNDERMINE,15,15,14,116,133,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+15,"A new global body, the United Nations Committee for Internet Related Policies, take over internet governance.",SUPPORT,108,993,5,111,119,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+15,"A new global body, the United Nations Committee for Internet Related Policies, take over internet governance.",UNDERMINE,113,3207,14,222,239,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+18,Goal line technology has to be adopted in football,SUPPORT,129,6579,9,266,278,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+18,Goal line technology has to be adopted in football,UNDERMINE,132,6580,13,216,232,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+19,permit the use of performance enhancing drugs in professional sports,SUPPORT,136,136,12,180,195,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+19,permit the use of performance enhancing drugs in professional sports,UNDERMINE,142,7798,5,296,304,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+21,Instant Replay Should Be Used in Major League Baseball,SUPPORT,153,151,10,215,228,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+21,Instant Replay Should Be Used in Major League Baseball,UNDERMINE,158,158,7,66,76,1.0,"[0, 0, 1, 2, 0]",UNDERMINE,False,False,False
+26,Atheism is the only way,SUPPORT,193,190,25,224,252,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+26,Atheism is the only way,UNDERMINE,201,199,13,104,120,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+29,Capitalism is better than socialism,SUPPORT,1879,1876,23,164,190,1.0,"[4, 0, 0, 0, 0]",SUPPORT,False,False,False
+29,Capitalism is better than socialism,UNDERMINE,1881,1878,22,131,156,1.0,"[0, 0, 0, 4, 0]",UNDERMINE,False,False,False
+34,Smoking in public spaces should be banned,SUPPORT,264,261,6,126,135,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+34,Smoking in public spaces should be banned,UNDERMINE,269,266,11,98,112,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+40,India’s Ban on the Satanic Verses is justified,SUPPORT,2236,2233,10,69,82,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+40,India’s Ban on the Satanic Verses is justified,UNDERMINE,303,300,7,77,87,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+42,We should fear the power of government over the Internet,SUPPORT,312,116,16,174,193,1.0,"[4, 1, 0, 0, 0]",SUPPORT,False,False,False
+42,We should fear the power of government over the Internet,UNDERMINE,314,7525,12,61,76,0.8,"[0, 1, 0, 4, 0]",UNDERMINE,False,False,False
+51,Hosting the Olympics is a good investment,SUPPORT,378,894,5,115,123,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+51,Hosting the Olympics is a good investment,UNDERMINE,379,376,5,155,163,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+53,Gambling must be banned,SUPPORT,393,390,8,210,221,1.0,"[4, 0, 0, 0, 0]",SUPPORT,False,False,False
+53,Gambling must be banned,UNDERMINE,397,1038,7,101,111,1.0,"[0, 0, 0, 4, 0]",UNDERMINE,False,False,False
+61,We should restrict violent video games,SUPPORT,21223,451,8,168,179,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+61,We should restrict violent video games,UNDERMINE,460,457,4,134,141,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+66,Access to the websites that deny the Holocaust must be blocked,SUPPORT,495,2234,10,113,126,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+66,Access to the websites that deny the Holocaust must be blocked,UNDERMINE,500,497,10,138,151,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+70,Major league baseball should continue to allow collisions at home plate,SUPPORT,526,524,7,145,155,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+70,Major league baseball should continue to allow collisions at home plate,UNDERMINE,530,527,12,92,107,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+71,The 2022 Football World Cup must be moved to the winter,SUPPORT,533,532,5,335,343,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+71,The 2022 Football World Cup must be moved to the winter,UNDERMINE,537,534,7,284,294,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+85,The EU should offer asylum to women from countries which have legislation that discriminates against women,SUPPORT,632,629,13,269,285,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+85,The EU should offer asylum to women from countries which have legislation that discriminates against women,UNDERMINE,635,632,13,184,200,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+96,Positive discrimination has to be used to increase diversity in university,SUPPORT,5451,5441,7,91,101,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+96,Positive discrimination has to be used to increase diversity in university,UNDERMINE,717,558,5,194,202,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+109,Partial birth abortions should be banned,SUPPORT,805,802,13,64,80,1.0,"[5, 0, 0, 0, 0]",SUPPORT,False,False,False
+109,Partial birth abortions should be banned,UNDERMINE,807,804,16,92,111,0.8,"[0, 1, 0, 4, 0]",UNDERMINE,False,False,False
+115,Hate speech on campus has to censored,SUPPORT,847,4563,3,31,37,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,True,False
+115,Hate speech on campus has to censored,UNDERMINE,852,1032,6,321,330,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+116,Parents should be able to choose the sex of their children,SUPPORT,858,855,6,176,185,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+116,Parents should be able to choose the sex of their children,UNDERMINE,860,3765,7,108,118,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+122,Gabon hosting the Africa Cup of Nations was a good thing,SUPPORT,899,538,5,236,244,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+122,Gabon hosting the Africa Cup of Nations was a good thing,UNDERMINE,902,890,2,97,102,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+124,Playoffs must be implemented in collegiate level american football,SUPPORT,914,911,5,185,193,1.0,"[2, 1, 0, 0, 0]",SUPPORT,False,False,False
+124,Playoffs must be implemented in collegiate level american football,UNDERMINE,916,913,8,205,216,1.0,"[0, 0, 1, 2, 0]",UNDERMINE,False,False,False
+126,Countries with very harsh training methods from participating in international competitions should be banned.,SUPPORT,929,926,14,169,186,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+126,Countries with very harsh training methods from participating in international competitions should be banned.,UNDERMINE,931,928,5,203,211,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+127,"Force the media to display, promote and report women’s sport equally to men’s sport.",SUPPORT,934,931,12,364,379,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,True
+127,"Force the media to display, promote and report women’s sport equally to men’s sport.",UNDERMINE,939,884,13,116,132,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+128,Chess must be at the Olympics,SUPPORT,940,938,8,107,118,1.0,"[5, 0, 0, 0, 0]",SUPPORT,False,False,False
+128,Chess must be at the Olympics,UNDERMINE,946,7165,11,164,178,1.0,"[0, 0, 0, 5, 0]",UNDERMINE,False,False,False
+135,Indiscriminate NSA surveillance of the rest of the world hurts the United States,SUPPORT,996,993,6,111,120,1.0,"[2, 1, 0, 0, 0]",SUPPORT,False,False,False
+135,Indiscriminate NSA surveillance of the rest of the world hurts the United States,UNDERMINE,1000,997,5,93,101,1.0,"[0, 0, 1, 2, 0]",UNDERMINE,False,False,False
+140,State funding to universities have to be conditioned upon all academic work being made available to the general public,SUPPORT,1030,1027,12,310,325,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+140,State funding to universities have to be conditioned upon all academic work being made available to the general public,UNDERMINE,1034,1031,17,248,268,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+141,Online gambling has to be banned,SUPPORT,1036,1033,5,83,91,1.0,"[2, 1, 0, 0, 0]",SUPPORT,False,False,False
+141,Online gambling has to be banned,UNDERMINE,1041,1038,6,101,110,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+153,Internet service providers should be allowed to block access to extremist websites,SUPPORT,1128,1125,15,98,116,1.0,"[4, 0, 0, 0, 0]",SUPPORT,False,False,False
+153,Internet service providers should be allowed to block access to extremist websites,UNDERMINE,21129,1130,6,182,191,1.0,"[0, 0, 0, 4, 0]",UNDERMINE,False,False,False
+162,Wire-tapped and ‘intercepted’ evidence must be allowed as admissible in court,SUPPORT,1201,1198,17,133,153,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+162,Wire-tapped and ‘intercepted’ evidence must be allowed as admissible in court,UNDERMINE,1204,1201,13,150,166,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+164,There must be a ban the sale of 3D printers to households,SUPPORT,1213,1211,10,126,139,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+164,There must be a ban the sale of 3D printers to households,UNDERMINE,1221,1218,7,221,231,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+169,The niqab and other face coverings in schools must be banned,SUPPORT,1250,1247,5,106,114,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+169,The niqab and other face coverings in schools must be banned,UNDERMINE,1255,6090,10,87,100,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+178,"Remove the words ""under God"" from the American Pledge of Allegiance",SUPPORT,1319,1316,5,64,72,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+178,"Remove the words ""under God"" from the American Pledge of Allegiance",UNDERMINE,1324,1321,9,39,51,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,True,False
+179,(as a Christian Church) allow the ordination of gay and lesbian priests,SUPPORT,1329,1326,11,58,72,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,True,False
+179,(as a Christian Church) allow the ordination of gay and lesbian priests,UNDERMINE,1333,1331,7,64,74,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+196,The development of genetically modified organisms have to be banned,SUPPORT,1456,1453,9,188,200,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+196,The development of genetically modified organisms have to be banned,UNDERMINE,1458,1455,14,162,179,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+231,Greece should default on its debt and return to the Drachma,SUPPORT,1706,1703,9,239,251,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+231,Greece should default on its debt and return to the Drachma,UNDERMINE,1710,1702,12,229,244,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+241,University education should be free,SUPPORT,22520,1775,12,117,132,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+241,University education should be free,UNDERMINE,1780,3987,15,122,140,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+276,There must be a single European Union army,SUPPORT,2035,2032,7,126,136,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,False,False
+276,There must be a single European Union army,UNDERMINE,2042,2039,13,115,131,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,False
+379,It is fine to do random drug-testing in schools,SUPPORT,2816,2813,5,137,145,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+379,It is fine to do random drug-testing in schools,UNDERMINE,2817,2814,3,284,290,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+421,News organisations should be free to exclude news of homosexuality where it causes offence to their viewers,SUPPORT,3136,3133,22,172,197,1.0,"[2, 1, 0, 0, 0]",SUPPORT,False,False,False
+421,News organisations should be free to exclude news of homosexuality where it causes offence to their viewers,UNDERMINE,3139,3136,28,194,225,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+430,We believe in world government,SUPPORT,3207,3204,8,150,161,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+430,We believe in world government,UNDERMINE,3213,3206,11,202,216,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+452,Deny Organs to Non-Donors,SUPPORT,3371,2284,3,63,69,1.0,"[3, 1, 0, 0, 0]",SUPPORT,False,False,False
+452,Deny Organs to Non-Donors,UNDERMINE,3378,3375,10,123,136,1.0,"[0, 0, 1, 3, 0]",UNDERMINE,False,False,False
+453,Promote safe sex through education at schools,SUPPORT,3802,3799,12,361,376,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,True
+453,Promote safe sex through education at schools,UNDERMINE,3807,3804,6,128,137,1.0,"[0, 0, 0, 4, 0]",UNDERMINE,False,False,False
+457,Provide breakfast for all school students,SUPPORT,3405,3402,12,64,79,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+457,Provide breakfast for all school students,UNDERMINE,3409,3406,5,58,66,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,True,False
+463,Ban the use of trans fats in food stuffs,SUPPORT,3447,3446,5,438,446,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,True
+463,Ban the use of trans fats in food stuffs,UNDERMINE,3451,3448,10,319,332,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+464,Allow pharmaceutical companies to advertise directly to consumers,SUPPORT,3455,3452,12,158,173,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+464,Allow pharmaceutical companies to advertise directly to consumers,UNDERMINE,3459,3456,15,327,345,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+469,Ban junk food from schools,SUPPORT,3489,3486,6,106,115,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+469,Ban junk food from schools,UNDERMINE,3492,3489,11,158,172,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+493,Store nuclear waste underground,SUPPORT,3656,3653,5,259,267,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+493,Store nuclear waste underground,UNDERMINE,3657,3654,5,132,140,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+498,The payment of welfare benefits to parents should be tied to their children's school attendance records,SUPPORT,3690,3687,21,316,340,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,False,False
+498,The payment of welfare benefits to parents should be tied to their children's school attendance records,UNDERMINE,3694,3691,7,205,215,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,False
+499,Vaccination must be made compulsory,SUPPORT,3695,3692,9,287,299,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+499,Vaccination must be made compulsory,UNDERMINE,3698,3695,9,295,307,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+501,Abolish standardized tests for University Admission,SUPPORT,3711,3708,4,123,130,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+501,Abolish standardized tests for University Admission,UNDERMINE,5617,5607,12,110,125,1.0,"[0, 0, 1, 2, 0]",UNDERMINE,False,False,False
+511,Make lessons in a foreign language compulsory for school pupils,SUPPORT,3780,3777,12,105,120,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+511,Make lessons in a foreign language compulsory for school pupils,UNDERMINE,3787,3784,10,128,141,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+519,The use of animals as objects of sport and entertainment should be banned.,SUPPORT,143,143,7,333,343,1.0,"[4, 0, 0, 0, 0]",SUPPORT,False,False,False
+519,The use of animals as objects of sport and entertainment should be banned.,UNDERMINE,3845,3842,11,251,265,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+520,Build hydroelectric dams,SUPPORT,3849,3846,11,80,94,1.0,"[2, 1, 0, 0, 0]",SUPPORT,False,False,False
+520,Build hydroelectric dams,UNDERMINE,3852,3849,4,41,48,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,True,False
+541,Christians should be allowed to wear the Cross at work,SUPPORT,3979,3976,23,161,187,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,False,False
+541,Christians should be allowed to wear the Cross at work,UNDERMINE,3982,3979,25,159,187,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,False
+544,Pay state school teachers based on merit,SUPPORT,4002,3999,12,76,91,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+544,Pay state school teachers based on merit,UNDERMINE,4007,4004,7,46,56,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,True,False
+556,Create a National High Speed Rail System in the U.S.,SUPPORT,4088,4085,8,221,232,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+556,Create a National High Speed Rail System in the U.S.,UNDERMINE,4092,4089,8,134,145,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+563,Golf is a Sport,SUPPORT,4165,4162,8,35,46,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,True,False
+563,Golf is a Sport,UNDERMINE,4181,4178,14,28,45,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,True,False
+566,Any vaccines should be required for children,SUPPORT,4240,4237,8,81,92,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,False,False
+566,Any vaccines should be required for children,UNDERMINE,4249,4246,4,223,230,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,False
+572,Prescription drugs should be advertised directly to consumers,SUPPORT,4377,4371,14,147,164,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+572,Prescription drugs should be advertised directly to consumers,UNDERMINE,4385,4379,12,148,163,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+584,Tablets should replace textbooks in K-12 schools,SUPPORT,4687,4681,11,55,69,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,True,False
+584,Tablets should replace textbooks in K-12 schools,UNDERMINE,4697,4691,8,26,37,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,True,False
+585,Social networking sites are good for our society,SUPPORT,4728,4722,13,100,116,1.0,"[4, 0, 0, 0, 0]",SUPPORT,False,False,False
+585,Social networking sites are good for our society,UNDERMINE,4755,4749,10,61,74,1.0,"[0, 0, 0, 4, 0]",UNDERMINE,False,False,False
+586,Students should have to wear school uniforms,SUPPORT,4759,4753,11,134,148,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,False,False
+586,Students should have to wear school uniforms,UNDERMINE,4776,4770,11,167,181,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,False
+594,Human activity is primarily responsible for global climate change,SUPPORT,4968,4958,18,129,150,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+594,Human activity is primarily responsible for global climate change,UNDERMINE,4976,5857,19,179,201,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+602,Bottled water should be banned,SUPPORT,5039,5027,8,192,203,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+602,Bottled water should be banned,UNDERMINE,25952,5030,11,192,206,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+605,Hosting the Olympic Games is beneficial,SUPPORT,5056,889,10,107,120,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+605,Hosting the Olympic Games is beneficial,UNDERMINE,5061,5051,12,136,151,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+607,Fighting should be allowed in hockey.,SUPPORT,5069,5059,9,173,185,1.0,"[2, 1, 0, 0, 0]",SUPPORT,False,False,False
+607,Fighting should be allowed in hockey.,UNDERMINE,5071,5061,11,155,169,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+611,Parents or other adults should be able to ban books from schools and libraries.,SUPPORT,5092,5082,19,152,174,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+611,Parents or other adults should be able to ban books from schools and libraries.,UNDERMINE,5095,5085,18,120,141,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+615,Google is the extremely reliable source of information,SUPPORT,5110,5100,12,166,181,1.0,"[2, 1, 0, 0, 0]",SUPPORT,False,False,False
+615,Google is the extremely reliable source of information,UNDERMINE,5111,5101,5,189,197,1.0,"[0, 0, 1, 2, 0]",UNDERMINE,False,False,False
+624,The health benefits of genetically modified foods outweigh their risks,SUPPORT,5171,5160,15,125,143,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,False,False
+624,The health benefits of genetically modified foods outweigh their risks,UNDERMINE,5172,5162,10,164,177,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,False
+633,States ought not possess nuclear weapons,SUPPORT,5706,5696,6,39,48,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,True,False
+633,States ought not possess nuclear weapons,UNDERMINE,5262,5252,20,58,81,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,True,False
+634,The voting age should be lowered to 16,SUPPORT,2560,2504,8,207,218,1.0,"[2, 1, 0, 0, 0]",SUPPORT,False,False,False
+634,The voting age should be lowered to 16,UNDERMINE,2562,2559,13,118,134,1.0,"[0, 0, 1, 2, 0]",UNDERMINE,False,False,False
+641,School Uniforms Should Be Mandatory,SUPPORT,5339,3682,5,111,119,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+641,School Uniforms Should Be Mandatory,UNDERMINE,4776,4770,11,167,181,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,False
+658,Hacking Can Be Justified,SUPPORT,5468,5459,5,42,50,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,True,False
+658,Hacking Can Be Justified,UNDERMINE,5473,1407,7,81,91,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,False
+662,Children should be allowed to have facebook accounts,SUPPORT,5495,5485,8,139,150,1.0,"[2, 1, 0, 0, 0]",SUPPORT,False,False,False
+662,Children should be allowed to have facebook accounts,UNDERMINE,5503,7575,6,68,77,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+668,Historical Artefacts Should Be Repatriated to Their Country of Origin,SUPPORT,5544,5533,11,57,71,1.0,"[2, 1, 0, 0, 0]",SUPPORT,False,True,False
+668,Historical Artefacts Should Be Repatriated to Their Country of Origin,UNDERMINE,435,5544,11,100,114,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+672,Books should have content warnings,SUPPORT,5585,5575,7,128,138,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+672,Books should have content warnings,UNDERMINE,5591,5583,3,91,97,1.0,"[0, 0, 1, 2, 0]",UNDERMINE,False,False,False
+677,Prescription drugs are overpriced,SUPPORT,5622,5612,6,81,90,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,False,False
+677,Prescription drugs are overpriced,UNDERMINE,5630,1352,7,107,117,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,False
+689,The world should go vegan,SUPPORT,4571,4565,10,71,84,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+689,The world should go vegan,UNDERMINE,4599,4574,9,60,72,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+692,There should be video replays for refs in football,SUPPORT,5743,6567,24,141,168,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,False,False
+692,There should be video replays for refs in football,UNDERMINE,5744,5735,8,135,146,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,False
+694,It is time to stop buying bottled water,SUPPORT,5760,5750,12,188,203,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+694,It is time to stop buying bottled water,UNDERMINE,5765,5755,9,123,135,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+714,Liberal democracies are better at providing people’s needs than non-democracies.,SUPPORT,5925,5912,8,238,249,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+714,Liberal democracies are better at providing people’s needs than non-democracies.,UNDERMINE,8093,3044,8,169,180,0.0,"[0, 0, 0, 0, 2]",NOT_A_PERSPECTIVE,True,False,False
+724,The EU should return power to national governments,SUPPORT,5999,6972,6,141,150,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,False,False
+724,The EU should return power to national governments,UNDERMINE,6000,5987,4,131,138,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,False
+735,It should be compulsory for all mothers to breastfeed for the first six months of their babies lives,SUPPORT,6071,6058,13,137,153,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+735,It should be compulsory for all mothers to breastfeed for the first six months of their babies lives,UNDERMINE,6073,6060,13,179,195,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+746,Parents of obese children be prosecuted with neglect,SUPPORT,6142,6129,19,250,272,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+746,Parents of obese children be prosecuted with neglect,UNDERMINE,6149,6136,15,47,65,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,True,False
+753,We should show more compassion to drug addicts,SUPPORT,6203,6189,6,76,85,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+753,We should show more compassion to drug addicts,UNDERMINE,6205,6192,7,109,119,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+762,We should ban the muslim veil,SUPPORT,1250,1247,5,106,114,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+762,We should ban the muslim veil,UNDERMINE,1255,6090,10,87,100,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+766,People should be allowed to sell their own organs,SUPPORT,6278,6265,7,112,122,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,False,False
+766,People should be allowed to sell their own organs,UNDERMINE,6281,6268,10,26,39,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,True,False
+780,Speed limits should be reduced,SUPPORT,6359,6346,4,95,102,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,False,False
+780,Speed limits should be reduced,UNDERMINE,6360,6347,18,183,204,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,False
+787,The UK is truly a democracy,SUPPORT,6398,6385,15,35,53,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,True,False
+787,The UK is truly a democracy,UNDERMINE,6401,6361,15,61,79,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,False
+788,Taking food thrown out by supermarkets should not be illegal,SUPPORT,6405,6392,8,70,81,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,False,False
+788,Taking food thrown out by supermarkets should not be illegal,UNDERMINE,6409,6396,11,43,57,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,True,False
+803,There is a world Water crisis,SUPPORT,6485,6472,11,47,61,1.0,"[2, 1, 0, 0, 0]",SUPPORT,False,True,False
+803,There is a world Water crisis,UNDERMINE,6489,6476,10,39,52,1.0,"[0, 0, 1, 2, 0]",UNDERMINE,False,True,False
+806,Wikileaks is a threat to national security,SUPPORT,6498,513,7,241,251,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,False,False
+806,Wikileaks is a threat to national security,UNDERMINE,6502,6489,16,67,86,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,False
+812,Chocolate is good for you,SUPPORT,6531,6518,6,93,102,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+812,Chocolate is good for you,UNDERMINE,6533,6520,4,138,145,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+820,"Use of goal line technology in football is overdue, and can only lead to benefits.",SUPPORT,6579,6567,10,141,154,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+820,"Use of goal line technology in football is overdue, and can only lead to benefits.",UNDERMINE,6587,6581,4,389,396,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,True
+826,Stop the Olympic Games,SUPPORT,6624,6611,14,246,263,1.0,"[2, 1, 0, 0, 0]",SUPPORT,False,False,False
+826,Stop the Olympic Games,UNDERMINE,6629,6616,11,243,257,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+830,University Fees Should Be Scrapped,SUPPORT,6666,5610,17,155,175,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+830,University Fees Should Be Scrapped,UNDERMINE,6675,6662,11,95,109,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+835,Co2 Does Not Cause Global Warming,SUPPORT,6736,6726,11,60,74,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+835,Co2 Does Not Cause Global Warming,UNDERMINE,6745,7456,5,165,173,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+853,Terrorism should not be allowed publicity,SUPPORT,6935,6922,15,80,98,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,False,False
+853,Terrorism should not be allowed publicity,UNDERMINE,6944,6931,8,154,165,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,False
+855,Plastic Bags should be banned,SUPPORT,6953,6952,4,68,75,1.0,"[2, 1, 0, 0, 0]",SUPPORT,False,False,False
+855,Plastic Bags should be banned,UNDERMINE,6963,4562,8,117,128,1.0,"[0, 0, 1, 2, 0]",UNDERMINE,False,False,False
+860,Creationism should be discussed in school science lessons,SUPPORT,7021,7012,7,88,98,1.0,"[2, 1, 0, 0, 0]",SUPPORT,False,False,False
+860,Creationism should be discussed in school science lessons,UNDERMINE,7028,1186,13,239,255,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+864,HIV/AIDS: There Should Be Compulsory Testing and Labeling of People with HIV,SUPPORT,3463,3460,10,104,117,1.0,"[2, 1, 0, 0, 0]",SUPPORT,False,False,False
+864,HIV/AIDS: There Should Be Compulsory Testing and Labeling of People with HIV,UNDERMINE,7053,7040,5,49,57,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,True,False
+890,Online education does more good than harm,SUPPORT,7166,7155,4,232,239,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,False,False
+890,Online education does more good than harm,UNDERMINE,7167,7113,9,105,117,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,False
+904,The threat of Climate Change is exaggerated,SUPPORT,4968,4958,18,129,150,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+904,The threat of Climate Change is exaggerated,UNDERMINE,4976,5857,19,179,201,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+908,Governments of resource-rich nations should impose high taxes on mining and extraction,SUPPORT,7248,7235,5,183,191,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,False,False
+908,Governments of resource-rich nations should impose high taxes on mining and extraction,UNDERMINE,7252,7237,17,281,301,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,False
+912,Deregulation and tax cuts should be embraced to lead the world out of economic crisis.,SUPPORT,7293,5573,6,192,201,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+912,Deregulation and tax cuts should be embraced to lead the world out of economic crisis.,UNDERMINE,7296,7283,12,276,291,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+921,Animal testing for medical research should be allowed.,SUPPORT,4534,4528,9,119,131,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+921,Animal testing for medical research should be allowed.,UNDERMINE,4543,7400,6,266,275,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+923,Minors Should Be Able to Obtain Abortions Without Parental Consent,SUPPORT,7440,7427,6,289,298,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+923,Minors Should Be Able to Obtain Abortions Without Parental Consent,UNDERMINE,7451,7433,14,206,223,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+935,It is good to gossip,SUPPORT,7540,7527,6,68,77,1.0,"[2, 0, 0, 0, 0]",SUPPORT,False,False,False
+935,It is good to gossip,UNDERMINE,7543,7530,11,64,78,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,False
+945,Privacy Online is Important,SUPPORT,7594,7723,6,288,297,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+945,Privacy Online is Important,UNDERMINE,7599,7581,6,85,94,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+956,Gender Equality is Treating Men and Women in the Same Way,SUPPORT,5452,5442,8,57,68,1.0,"[0, 3, 0, 0, 0]",MILDLY_SUPPORT,False,True,False
+956,Gender Equality is Treating Men and Women in the Same Way,UNDERMINE,7641,7628,11,135,149,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+975,A Doping Cheat’s Entire Olympic Team Should Be Stripped Of Their Medals,SUPPORT,7811,7799,11,338,352,1.0,"[4, 0, 0, 0, 0]",SUPPORT,False,False,True
+975,A Doping Cheat’s Entire Olympic Team Should Be Stripped Of Their Medals,UNDERMINE,7815,7803,18,316,337,1.0,"[0, 0, 0, 4, 0]",UNDERMINE,False,False,False
+988,Roger Federer Is Not the Greatest Tennis Player of All Time,SUPPORT,7909,7887,8,231,242,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+988,Roger Federer Is Not the Greatest Tennis Player of All Time,UNDERMINE,7903,7890,8,187,198,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+994,Poorer Countries Should Abandon Free Trade Agreements,SUPPORT,23,7948,4,318,325,1.0,"[1, 4, 0, 0, 0]",MILDLY_SUPPORT,False,False,False
+994,Poorer Countries Should Abandon Free Trade Agreements,UNDERMINE,7969,7956,15,409,427,1.0,"[0, 0, 0, 2, 0]",UNDERMINE,False,False,True
+996,There is a good case for stating that there is a God,SUPPORT,7984,7971,16,130,149,1.0,"[3, 0, 0, 0, 0]",SUPPORT,False,False,False
+996,There is a good case for stating that there is a God,UNDERMINE,7995,7982,12,258,273,1.0,"[0, 0, 0, 3, 0]",UNDERMINE,False,False,False
+1004,Net Neutrality – All Internet Traffic Should Be Treated Equally,SUPPORT,5025,5015,18,122,143,1.0,"[6, 0, 0, 0, 0]",SUPPORT,False,False,False
+1004,Net Neutrality – All Internet Traffic Should Be Treated Equally,UNDERMINE,5027,5017,14,166,183,1.0,"[0, 0, 0, 6, 0]",UNDERMINE,False,False,False
