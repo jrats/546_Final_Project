@@ -1,0 +1,5 @@
+metric,claims,topics_tested,p,p_holm
+baseline_nca,116,18,0.3039,1.0
+human_minus_llm,113,18,0.5932,1.0
+high_minus_low,111,18,0.492,1.0
+high_minus_control,111,18,0.5909,1.0

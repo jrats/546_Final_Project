@@ -1,0 +1,5 @@
+metric,claims_in_test,claims_with_value,topics_tested,topics_left_out,H,p,p_holm
+baseline_nca,109,116,9,"culture (1), ethics (3), freedom_of_speech (3)",6.406,0.6019,1.0
+human_minus_llm,107,113,9,"culture (1), ethics (3), freedom_of_speech (2)",10.567,0.2274,0.9096
+high_minus_low,105,111,9,"culture (1), ethics (3), freedom_of_speech (2)",4.759,0.783,1.0
+high_minus_control,105,111,9,"culture (1), ethics (3), freedom_of_speech (2)",7.022,0.5343,1.0
