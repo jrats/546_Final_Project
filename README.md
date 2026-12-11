@@ -37,8 +37,9 @@ We use the **Perspectrum dataset (Chen et al., 2019)**, which contains controver
 
 
 
-Chen et al., 2019 Paper: https://cogcomp.seas.upenn.edu/papers/CKYCR19.pdf
-Perspectrum dataset repository: https://github.com/CogComp/perspectrum/tree/master/data/dataset
+Please find the Perspectrum dataset paper and repository below:  
+- Chen et al., 2019 Paper: https://cogcomp.seas.upenn.edu/papers/CKYCR19.pdf 
+- Perspectrum dataset repository: https://github.com/CogComp/perspectrum/tree/master/data/dataset
 
 ### Data Preprocessing
 
