@@ -1,7 +1,7 @@
 
 # It's Not Just What You Say, but Who Says It: Source Effects on LLM Stance Revision
 
-**CS 546 — Conversational AI | University of Illinois Urbana-Champaign**
+**CS 546 | University of Illinois Urbana-Champaign**
 
 **Team Members:** Praneetha Ankisettipalli, Niharika Bhattacharjee, Geethu Joseph, Juhi Singh
 
@@ -35,11 +35,16 @@ Our study addresses four research questions:
 
 We use the **Perspectrum dataset (Chen et al., 2019)**, which contains controversial claims, supporting and opposing perspectives, and associated evidence.
 
+
+
+Chen et al., 2019 Paper: https://cogcomp.seas.upenn.edu/papers/CKYCR19.pdf
+Perspectrum dataset repository: https://github.com/CogComp/perspectrum/tree/master/data/dataset
+
 ### Data Preprocessing
 
 Our preprocessing pipeline involved:
 
-1. Starting with 907 controversial claims.
+1. Starting with 907 controversial claims from the Perspectrum dataset.
 2. Removing claims without topic annotations, leaving 786 claims.
 3. Retaining arguments with associated evidence and definitive SUPPORT or UNDERMINE labels.
 4. Selecting claims containing at least one supporting and one opposing argument.
@@ -302,8 +307,9 @@ Future work could examine additional models and datasets, repeated trials, and i
 ## Team Contributions
 
 **Niharika Bhattacharjee**
-- Perspectrum dataset preprocessing.
+- Perspectrum dataset preprocessing, and AWS bedrock set up for team. 
 - Design, implementation, and analysis of RQ1.
+- Pilot and full-scale experiments (full dataset).
 
 **Praneetha Ankisettipalli**
 - Design and implementation of RQ2.
